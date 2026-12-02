@@ -20,10 +20,11 @@ public class Spikes : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            playerHealth.Die(); 
-            playerHealth.TakeDamage(0);
-         //   SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-           // healthUI.UpdateHearts(playerHealth.currentHealth);
+            playerHealth.TakeDamage(2);
+          //  playerHealth.Die(); 
+          // SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+          
+        //    healthUI.UpdateHearts(playerHealth.currentHealth);
 
         }
     }

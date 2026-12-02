@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class GameController : MonoBehaviour
 {
-    int progressAmount;
+   public int progressAmount;
     public Slider progressSlider;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

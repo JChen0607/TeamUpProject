@@ -5,10 +5,10 @@ public class PlayerMove : MonoBehaviour
     private float horizontal;
     [SerializeField] private float walkSpeed = 5f;
     [SerializeField] private float sprintSpeed = 9f;
-    private float jumpingPower = 8f;
+   public float jumpingPower = 8f;
     private bool isFacingRight= true;
 
-    [SerializeField] private Rigidbody2D rb;
+    [SerializeField] public Rigidbody2D rb;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private Animator animator;
@@ -61,7 +61,7 @@ public class PlayerMove : MonoBehaviour
         );
     }
 
-    private bool IsGrounded()
+    public bool IsGrounded()
     {
         return Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
     }
