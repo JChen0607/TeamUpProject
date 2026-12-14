@@ -4,7 +4,9 @@ using UnityEngine.SceneManagement;
 public class Spikes : MonoBehaviour
 {
     public PlayerHealth playerHealth; // Reference to the PlayerHealth script  
-    public HealthUI healthUI;  // Reference to the HealthUI script
+    public HealthUI HealthUI;
+    public GameObject player;
+    // Reference to the HealthUI script
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -20,12 +22,16 @@ public class Spikes : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            playerHealth.TakeDamage(2);
-          //  playerHealth.Die(); 
-          // SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-          
-        //    healthUI.UpdateHearts(playerHealth.currentHealth);
+            
+            playerHealth.TakeDamage(1);
+            HealthUI.UpdateHearts(playerHealth.currentHealth);
+            DontDestroyOnLoad(HealthUI.gameObject);
+            //  playerHealth.Die(); 
+            // SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+
+            //    healthUI.UpdateHearts(playerHealth.currentHealth);
 
         }
     }
+   
 }

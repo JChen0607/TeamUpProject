@@ -24,7 +24,7 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    public void TakeDamage(int damage = 1)
+    public void TakeDamage(int damage)
     {
         if (currentHealth <= 0 || damage <= 0)
         {
@@ -44,10 +44,10 @@ public class PlayerHealth : MonoBehaviour
             healthUI.UpdateHearts(currentHealth);
         }
 
-    /* if (currentHealth <= 0)
+    if (currentHealth <= 0)
         {
             Die();
-        } */
+        } 
       
     }
 
